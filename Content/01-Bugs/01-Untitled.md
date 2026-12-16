@@ -7,14 +7,14 @@ Untitled Bug |
 
 Health = 1
 Damage = 1
-Speed = nil
+Speed = 4
+
+AttackRate = 0.2(sec)
 
 Defence = 0%
+DamageBoost = 0%
 
 CanBeCrushed? = True
-
-Can
-
-
+CanDazeOtherBugs = False
 
 </details>
