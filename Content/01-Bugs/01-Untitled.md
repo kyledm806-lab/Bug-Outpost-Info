@@ -11,11 +11,17 @@
 | :--- | :--- |
 | **Health** | 1 |
 | **Damage** | 1 |
-| **Speed** | 4 |
-| **AttackRate** | 0.2 (sec) |
+| **Speed** | 4 (Tiles per sec) |
+| **Attack-Rate** | 0.2 (sec) |
 | **Defence** | 0% |
-| **DamageBoost** | 0% |
-| **CanBeCrushed?** | True |
-| **CanDazeOtherBugs** | False |
+| **Damage-Boost** | 0% |
+| **Can-Be-Crushed?** | True |
+| **Can-Daze-Other-Bugs** | False |
+| **Will-Target-Defensive-Buildings** | False |
+| **Will-Target-Defensive-People** | True |
+| **Will-Target-Working-People** | True |
+| **Will-Prioritize-Defensive-Buildings** | False |
+| **Will-Prioritize-Defensive-People** | True (not confirmed) |
+| **Will-Prioritize-Working-People** | True (not confirmed) |
 
 </details>
