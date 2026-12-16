@@ -18,7 +18,7 @@ Write a short summary of this bug here. Explain how it appears in waves, its str
 
 | Untitled Bug | |
 | :--- | :--- |
-<img width="200" alt="Untitled Bug" src="../images/untitled-bug.png" />
+|<img width="200" alt="Untitled Bug" src="../images/untitled-bug.png" />
 | **Health** | `1` |
 | **Damage** | `1` |
 | **Speed** | `4 tiles/sec` |
