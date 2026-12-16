@@ -1,5 +1,15 @@
 <details>
-<summary>Click to open box</summary>
+<summary><b>Click to view installation steps</b></summary>
 
-Your hidden text goes here (keep a blank line after `</summary>`).
+Here is the content hidden inside the box:
+
+1. Clone the repository
+2. Run `npm install`
+3. Check the [Setup Guide](https://github.com) for troubleshooting
+
+---
+
+> [!TIP]
+> You can even put callouts, lists, and horizontal lines inside a collapsible box!
+
 </details>
