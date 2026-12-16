@@ -1,15 +1,20 @@
-<details>
-<summary><b>Click to view installation steps</b></summary>
-
-Here is the content hidden inside the box:
-
-1. Clone the repository
-2. Run `npm install`
-3. Check the [Setup Guide](https://github.com) for troubleshooting
-
+Untitled Bug |
+| :--- | :--- |
+<img width="228" height="251" alt="Screenshot 2026-12-16 182637" src="https://github.com/user-attachments/assets/0e7610f5-1732-4fbd-aa5a-8de5b73a3fbf" />
 ---
+<details>
+<summary><b>Stats</b></summary>
 
-> [!TIP]
-> You can even put callouts, lists, and horizontal lines inside a collapsible box!
+Health = 1
+Damage = 1
+Speed = nil
+
+Defence = 0%
+
+CanBeCrushed? = True
+
+Can
+
+
 
 </details>
