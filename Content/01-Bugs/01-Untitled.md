@@ -59,7 +59,7 @@ Write a short summary of this bug here. Explain how it appears in waves, its str
 | **Watch Tower** | ✅ |
 | **Field Fort** | ✅ |
 | **Shortest Path** | ✅ |
-| **Farthest Path** | ✅ |
-| **In Path** | ✅ |
+| **Farthest Path** | ❌ |
+| **In Path** | ❌ |
 
 </details>
